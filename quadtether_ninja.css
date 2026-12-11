@@ -1,0 +1,97 @@
+/* QuadTether Pro • Dark Broadcast Theme for VDO.Ninja Sender */
+:root {
+  --qt-bg: #05070c;
+  --qt-panel: #0c1018;
+  --qt-elevated: #141b29;
+  --qt-border: #26324a;
+  --qt-cyan: #22d3ee;
+  --qt-emerald: #34d399;
+  --qt-crimson: #f43f5e;
+  --qt-text: #f8fafc;
+  --qt-muted: #94a3b8;
+}
+
+html, body {
+  background: radial-gradient(ellipse 80% 45% at 50% -10%, rgba(34, 211, 238, 0.14), transparent 65%), #05070c !important;
+  color: #f8fafc !important;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+}
+
+/* Override light/gray default containers & settings cards */
+#container, #main, #setup, #settings, #menu, #controlButtons,
+.container, .box, .card, .panel, .settings, .menu, .input-group,
+[class*="box"], [class*="card"], [class*="menu"], [class*="setting"] {
+  background-color: rgba(12, 16, 24, 0.92) !important;
+  color: #f8fafc !important;
+  border-color: #26324a !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+h1, h2, h3, h4, label, span, p, div {
+  color: #f8fafc;
+}
+
+/* Buttons */
+button, .btn, input[type="button"], input[type="submit"] {
+  background: linear-gradient(180deg, #171f30 0%, #0f1522 100%) !important;
+  color: #f8fafc !important;
+  border: 1px solid #2a3650 !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  transition: all 0.16s ease !important;
+}
+
+button:hover, .btn:hover {
+  border-color: #22d3ee !important;
+  color: #22d3ee !important;
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.28) !important;
+}
+
+/* Primary / Start / Confirm Buttons */
+#startButton, .start, .btn-success, button[style*="green"], button.green {
+  background: linear-gradient(135deg, #38bdf8 0%, #22d3ee 55%, #10b981 100%) !important;
+  color: #031117 !important;
+  border: 1px solid rgba(165, 243, 252, 0.8) !important;
+  font-weight: 800 !important;
+  box-shadow: 0 4px 18px rgba(34, 211, 238, 0.35) !important;
+}
+
+/* Hangup / Mute / Danger Buttons */
+button[style*="red"], .btn-danger, #hangupButton, .hangup {
+  background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%) !important;
+  color: #ffffff !important;
+  border-color: #fda4af !important;
+}
+
+/* Dropdowns & Inputs */
+select, input[type="text"], input[type="password"], input[type="number"], textarea {
+  background: #060911 !important;
+  color: #f8fafc !important;
+  border: 1px solid #2a3650 !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+}
+
+select:focus, input:focus {
+  border-color: #22d3ee !important;
+  outline: none !important;
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.25) !important;
+}
+
+select option {
+  background: #0c1018 !important;
+  color: #f8fafc !important;
+}
+
+/* Video preview frame */
+video {
+  border-radius: 12px !important;
+  border: 1px solid rgba(34, 211, 238, 0.32) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #05070c; }
+::-webkit-scrollbar-thumb { background: #26324a; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #22d3ee; }
